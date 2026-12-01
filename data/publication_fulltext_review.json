@@ -1706,6 +1706,80 @@
       "evidence_summary": "The main problem is biometric presentation-attack detection under modality-specific domain shifts. Dynamic receptive fields and domain-relation weighted fusion improve cross-domain anti-spoofing, missing-modality robustness and limited-source performance. Vision-language alignment supports this security task; it is not the main general-purpose foundation-model contribution.",
       "identity_verification": "Complete DBLP signatures: exact Joey Tianyi Zhou at position 7 of 9, linked to pid/123/5110; author order also corroborated by first-author university page https://faculty.hfut.edu.cn/diaoyunfeng/en/index.htm",
       "fulltext_note": "Full paper was not read. Official abstract clearly supports Trustworthy AI; no unresolved classification ambiguity."
+    },
+    {
+      "title": "DART: Deformable Adaptive Reasoning with Temporal Queries for Online Skeleton-Based Action Recognition.",
+      "year": "2026",
+      "venue": "ECCV (34)",
+      "url": "https://dblp.org/rec/conf/eccv/ZhengGXYZWCZ26",
+      "number": 127,
+      "category": "Others",
+      "source": "agent_official_abstract_review",
+      "classified_on": "2026-12-01",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-37450-9_8",
+      "doi": "10.1007/978-3-032-37450-9_8",
+      "version": "Published ECCV 2026 chapter, pages 149–166; first online 2026-10-03",
+      "fulltext_status": "not_required_clear_official_abstract",
+      "sections_reviewed": [
+        "Official abstract"
+      ],
+      "pages_reviewed": [],
+      "page_note": "HTML preview has no page coordinates; no PDF pages reviewed.",
+      "evidence_summary": "Main contribution is task-specific online skeleton action recognition using adaptive historical-frame sampling and temporal query decoding. The abstract establishes a specialized recognition objective, rather than general foundation models, security or computational/data-efficiency optimization. Others is a topic decision, not an access fallback.",
+      "identity_verification": "Complete DBLP signatures: exact Joey Tianyi Zhou at position 8 of 8, linked to pid/123/5110. Title and full author order also match the publisher page.",
+      "confidence": "high"
+    },
+    {
+      "title": "Weigh for transfer: Adaptive self-weighted neuron modulation for continual reinforcement learning.",
+      "year": "2026",
+      "venue": "Knowledge-Based Systems",
+      "url": "https://dblp.org/rec/journals/kbs/LiYZLZZ26",
+      "number": 128,
+      "category": "Others",
+      "source": "agent_required_fulltext_unavailable_fallback",
+      "classified_on": "2026-12-01",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705126017260",
+      "doi": "10.1016/j.knosys.2026.117000",
+      "version": "Published Knowledge-Based Systems 352 Part B, article 117000; 2026-10-25",
+      "fulltext_status": "required_fulltext_unavailable",
+      "sections_reviewed": [
+        "Official highlights and abstract",
+        "Introduction",
+        "Section 3.1 problem-definition snippet only",
+        "Section 4 methodology snippet only",
+        "Section 5.1 experimental-setup snippet only",
+        "Section 6 conclusion snippet only"
+      ],
+      "pages_reviewed": [],
+      "page_note": "HTML preview has no page coordinates; no PDF pages reviewed.",
+      "evidence_summary": "Abstract and introduction discuss continual-policy plasticity, semantic subnetworks and allocation efficiency. Deciding whether efficiency is the primary contribution requires complete methods, experiments and conclusions. The publisher redirected to a preview with institutional/purchase access; only truncated section snippets were available. The linked author code repository provided no matching paper, and an exact-title PDF search found no verifiable manuscript. Conservatively Others under the evidence-access fallback; no claim of full-paper review.",
+      "identity_verification": "Complete DBLP signatures: exact Joey Tianyi Zhou at position 5 of 6, linked to pid/123/5110. Title and full author order also match the publisher page.",
+      "confidence": "conservative_fallback"
+    },
+    {
+      "title": "Collaborative multi-instance feature aggregation for visual privacy protection.",
+      "year": "2027",
+      "venue": "Pattern Recognition",
+      "url": "https://dblp.org/rec/journals/pr/JiaDWCZZW27",
+      "number": 129,
+      "category": "Trustworthy AI",
+      "source": "agent_official_abstract_review",
+      "classified_on": "2026-12-01",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326018911",
+      "doi": "10.1016/j.patcog.2026.114927",
+      "version": "Published Pattern Recognition 183, article 114927 (2027 issue); online-publication evidence dated 2026-09-29 from coauthor institution 6G Flagship",
+      "fulltext_status": "not_required_clear_official_abstract",
+      "sections_reviewed": [
+        "Official highlights and abstract",
+        "Introduction"
+      ],
+      "pages_reviewed": [],
+      "page_note": "HTML preview has no page coordinates; no PDF pages reviewed.",
+      "evidence_summary": "The paper protects visual identity by aggregating feature fragments across people, balancing anonymization against downstream utility. Privacy preservation and identity-leakage mitigation are the explicit central objectives; classification is clearly Trustworthy AI. Full paper was not read or needed for this unambiguous abstract decision.",
+      "identity_verification": "Complete DBLP signatures: exact Joey Tianyi Zhou at position 6 of 7, linked to pid/123/5110. Title and full author order also match the publisher page.",
+      "confidence": "high",
+      "publication_date_source": "https://www.6gflagship.com/publications/collaborative-multi-instance-feature-aggregation-for-visual-privacy-protection/"
     }
-  ]
+  ],
+  "last_monthly_update": "2026-12-01"
 }
