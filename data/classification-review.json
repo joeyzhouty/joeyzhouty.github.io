@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "url": "https://dblp.org/rec/conf/emnlp/FengSZWWFZCZZXQHL26",
+    "venues": [
+      "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+    ],
+    "books": [
+      "EMNLP (Findings)"
+    ],
+    "title": "AgentSwing: Adaptive Parallel Context Management Routing for Long-Horizon Web Agents.",
+    "year": "2026",
+    "authors": [
+      "Zhaopeng Feng",
+      "Liangcai Su",
+      "Zhen Zhang 0008",
+      "Xinyu Wang 0013",
+      "Xiaobin Wang 0004",
+      "Runnan Fang",
+      "Xiaotian Zhang",
+      "Hui Chen",
+      "Qi Zhang 0153",
+      "Joey Tianyi Zhou",
+      "Pengjun Xie",
+      "Chenxiong Qian",
+      "Bryan Hooi",
+      "Zuozhu Liu"
+    ],
+    "author_ids": [
+      "https://dblp.org/pid/329/6150",
+      "https://dblp.org/pid/289/2669",
+      "https://dblp.org/pid/19/5112-8",
+      "https://dblp.org/pid/68/1277-13",
+      "https://dblp.org/pid/17/5812-4",
+      "https://dblp.org/pid/366/7166",
+      "https://dblp.org/pid/125/2864",
+      "https://dblp.org/pid/12/417",
+      "https://dblp.org/pid/52/323-153",
+      "https://dblp.org/pid/123/5110",
+      "https://dblp.org/pid/212/1755",
+      "https://dblp.org/pid/147/2276",
+      "https://dblp.org/pid/169/9975",
+      "https://dblp.org/pid/173/9297"
+    ],
+    "author_role": "middle",
+    "venue": "EMNLP (Findings)",
+    "category": null,
+    "needs_review": true,
+    "review_type": "category",
+    "review_reason": "Needs source-backed topic review; read the full paper when the abstract is insufficient or ambiguous.",
+    "choices": [
+      "Efficient AI",
+      "Trustworthy AI",
+      "Foundation Models & Agents",
+      "Others"
+    ]
+  },
+  {
+    "url": "https://dblp.org/rec/journals/tip/LuoXXWQZZW26",
+    "venues": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "books": [],
+    "title": "Multi-View Synergistic Learning With Vision-Language Adaptation for Low-Resource Biomedical Image Classification.",
+    "year": "2026",
+    "authors": [
+      "Xiaoliu Luo",
+      "Minxue Xiao",
+      "Ting Xie 0004",
+      "Mengzhu Wang",
+      "Huiqing Qi",
+      "Joey Tianyi Zhou",
+      "Taiping Zhang",
+      "Xu Wang 0028"
+    ],
+    "author_ids": [
+      "https://dblp.org/pid/260/8562",
+      "https://dblp.org/pid/436/0415",
+      "https://dblp.org/pid/41/3159-4",
+      "https://dblp.org/pid/279/5316",
+      "https://dblp.org/pid/306/1048",
+      "https://dblp.org/pid/123/5110",
+      "https://dblp.org/pid/41/2029",
+      "https://dblp.org/pid/181/2815-28"
+    ],
+    "author_role": "middle",
+    "venue": "IEEE Transactions on Image Processing",
+    "category": null,
+    "needs_review": true,
+    "review_type": "category",
+    "review_reason": "Needs source-backed topic review; read the full paper when the abstract is insufficient or ambiguous.",
+    "choices": [
+      "Efficient AI",
+      "Trustworthy AI",
+      "Foundation Models & Agents",
+      "Others"
+    ]
+  }
+]
